@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(powershell:*)",
+      "Bash(ls -la \"C:\\Users\\mattia\\Documents\\Programmare\\ccstudio\\versy\\.settings\"\" 2>&1 || dir \"C:UsersmattiaDocumentsProgrammareccstudioversy.settings\"\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

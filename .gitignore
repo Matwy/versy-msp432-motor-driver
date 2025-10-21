@@ -1,0 +1,41 @@
+# Code Composer Studio
+Debug/
+Release/
+*.out
+*.map
+*.hex
+*.obj
+*.asm
+*.d
+*.pp
+*.exe
+
+# Build artifacts
+*.o
+*.elf
+*.bin
+*.lst
+
+# CCS specific
+.launches/
+RemoteSystemsTempFiles/
+.ccsproject.orig
+.cproject.orig
+
+# IDE settings (keep .ccsproject, .cproject, .project for team sharing)
+.settings/org.eclipse.core.resources.prefs
+
+# Backup files
+*~
+*.bak
+*.swp
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.cache
